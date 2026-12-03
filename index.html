@@ -1,0 +1,97 @@
+<!--
+Section: Web Development I Lab
+Project Name: Personal Portfolio Website
+Page Name: index.html
+Student: Krish Sharma
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krish Sharma - Personal Portfolio</title>
+</head>
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>Krish Sharma</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Technical Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="hero">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Hello! I am Krish Sharma, a computer science student learning web development and Python.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/profile-photo.jpeg" alt="Profile photograph of Krish Sharma" width="160">\n            <p>I am interested in technology, learning new skills, and building useful projects. I also enjoy sports and working as part of a team.</p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <ul>
+                <li><strong>Swasthya 360:</strong> A working prototype designed to help users understand and manage health information after hospital discharge.</li>
+                <li><strong>Personal Portfolio Website:</strong> A simple website that introduces me and presents my skills and projects.</li>
+                <li><strong>Restaurant Website:</strong> A sample website idea for displaying restaurant information and menu items.</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <table border="1">
+                <tr>
+                    <th>Skill</th>
+                    <th>Learning Level</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Basic</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" placeholder="Enter your message" required></textarea>
+                </p>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Krish Sharma</p>
+    </footer>
+
+</body>
+</html>
